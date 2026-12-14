@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="592" viewBox="0 0 960 592" role="img" aria-labelledby="node-004-title node-004-desc" id="node-004-root">
+<title id="node-004-title">Run SDPose Estimation</title>
+<desc id="node-004-desc">Run SDPose Estimation 接收 5 项必填和 13 项可选输入，提供 2 个输出端口。</desc>
+<defs>
+      <style>#node-004-root .diagram-container { width:100%;overflow-x:auto }
+      @media print {
+#node-004-root .diagram-container { overflow-x:visible }
+}
+      @media (prefers-color-scheme: dark) {
+#node-004-root [fill="#f4f7fb"] { fill:#1b2436 }
+      #node-004-root [stroke="#f4f7fb"] { stroke:#1b2436 }
+      #node-004-root [fill="#1a2744"] { fill:#f4f7fb }
+      #node-004-root [fill="#1b4f9c"] { fill:#7eb3f0 }
+      #node-004-root [stroke="#1b4f9c"] { stroke:#7eb3f0 }
+      #node-004-root [fill="#3d4f72"] { fill:#b7c3d4 }
+      #node-004-root [stroke="#3d4f72"] { stroke:#b7c3d4 }
+      #node-004-root [fill="#4a6285"] { fill:#8fa0b8 }
+      #node-004-root [stroke="#4a6285"] { stroke:#8fa0b8 }
+}</style><marker id="node-004-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#3d4f72"/></marker><marker id="node-004-arrow-accent" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#1b4f9c"/></marker><marker id="node-004-arrow-link" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8 Z" fill="#1b4f9c"/></marker></defs>
+<rect width="100%" height="100%" fill="#f4f7fb" rx="6"/>
+<path d="M308 158H326Q334 158 334 166V268Q334 276 342 276H360" fill="none" stroke="#3d4f72" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#node-004-arrow)"/>
+<path d="M308 424H326Q334 424 334 416V324Q334 316 342 316H360" fill="none" stroke="#3d4f72" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#node-004-arrow)"/>
+<path d="M600 296H652" fill="none" stroke="#3d4f72" stroke-width="1.6" opacity="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#node-004-arrow)"/>
+<rect x="40" y="40" width="268" height="236" fill="#f4f7fb" stroke="#4a6285" stroke-width="1" rx="6" />
+<text x="56" y="69" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="16" letter-spacing="0" fill="#3d4f72" >必填输入</text>
+<text x="292" y="69" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="550" font-size="15" letter-spacing="0" fill="#3d4f72" >5</text>
+<path d="M40 84h268" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="109" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >sdpose_model</text>
+<text x="56" y="129" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >SDPOSE_MODEL</text>
+<path d="M56 140h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="161" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >images</text>
+<text x="292" y="161" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >IMAGE</text>
+<path d="M56 172h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="193" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >score_threshold</text>
+<text x="292" y="193" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >FLOAT</text>
+<path d="M56 204h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="225" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >overlay_alpha</text>
+<text x="292" y="225" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >FLOAT</text>
+<text x="56" y="257" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="500" font-size="14" letter-spacing="0" fill="#4a6285" >另有 1 项，详见下表</text>
+<rect x="40" y="296" width="268" height="256" fill="#f4f7fb" stroke="#4a6285" stroke-width="1" rx="6" />
+<text x="56" y="325" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="16" letter-spacing="0" fill="#3d4f72" >可选输入</text>
+<text x="292" y="325" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="550" font-size="15" letter-spacing="0" fill="#3d4f72" >13</text>
+<path d="M40 340h268" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="365" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >data_from_florence2</text>
+<text x="56" y="385" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >JSON</text>
+<path d="M56 396h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="417" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >grounding_dino_model</text>
+<text x="56" y="437" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >GROUNDING_DINO_MODEL</text>
+<path d="M56 448h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="469" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >prompt</text>
+<text x="292" y="469" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >STRING</text>
+<path d="M56 480h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="56" y="501" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >gd_threshold</text>
+<text x="292" y="501" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >FLOAT</text>
+<text x="56" y="533" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="500" font-size="14" letter-spacing="0" fill="#4a6285" >另有 9 项，详见下表</text>
+<rect x="652" y="224" width="268" height="140" fill="#f4f7fb" stroke="#4a6285" stroke-width="1" rx="6" />
+<text x="668" y="253" text-anchor="start" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="16" letter-spacing="0" fill="#3d4f72" >输出端口</text>
+<text x="904" y="253" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="550" font-size="15" letter-spacing="0" fill="#3d4f72" >2</text>
+<path d="M652 268h268" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="668" y="293" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >images</text>
+<text x="904" y="293" text-anchor="end" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >IMAGE</text>
+<path d="M668 304h236" fill="none" stroke="#4a6285" stroke-width="1" opacity="0.17" stroke-linejoin="round" stroke-linecap="round" />
+<text x="668" y="325" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#1a2744" >pose_keypoint</text>
+<text x="668" y="345" text-anchor="start" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="15" letter-spacing="0" fill="#3d4f72" >POSE_KEYPOINT</text>
+<rect x="360" y="236" width="240" height="120" fill="#1b4f9c" stroke="none" stroke-width="1" rx="6" />
+<text x="480" y="266" text-anchor="middle" font-family="'Geist Mono',Menlo,Consolas,'Liberation Mono','PingFang SC','Microsoft YaHei',monospace" font-weight="500" font-size="13" letter-spacing="1.2" fill="#f4f7fb" >COMFYUI  /  NODE</text>
+<text x="480" y="300" text-anchor="middle" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="18" letter-spacing="0" fill="#f4f7fb" >Run SDPose</text>
+<text x="480" y="324" text-anchor="middle" font-family="'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="18" letter-spacing="0" fill="#f4f7fb" >Estimation</text>
+</svg>

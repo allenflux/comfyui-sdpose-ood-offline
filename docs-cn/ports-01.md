@@ -1,4 +1,4 @@
-# ComfyUI-SDPose-OOD · 接线图册
+# SDPose OOD · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -15,15 +15,7 @@
 
 工作流标识 `GroundingDinoModelLoader_SDPose`　·　菜单 `SDPose`
 
-```mermaid
-flowchart LR
-    N["Load GroundingDINO Model (SDPose)"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["GROUNDING_DINO_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load GroundingDINO Model (SDPose) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -36,15 +28,7 @@ flowchart LR
 
 工作流标识 `SDPoseOODLoader`　·　菜单 `SDPose`
 
-```mermaid
-flowchart LR
-    N["Load SDPose Model"]
-    A["model_type · COMBO<br/>unet_precision · COMBO<br/>device · COMBO<br/>unload_on_finish · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["SDPOSE_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load SDPose Model · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -60,15 +44,7 @@ flowchart LR
 
 工作流标识 `YOLOModelLoader`　·　菜单 `SDPose`
 
-```mermaid
-flowchart LR
-    N["Load YOLO Model"]
-    A["model_name · COMBO"] -->|必填| N
-    N -->|输出| Z["YOLO_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load YOLO Model · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -81,17 +57,7 @@ flowchart LR
 
 工作流标识 `SDPoseOODProcessor`　·　菜单 `SDPose`
 
-```mermaid
-flowchart LR
-    N["Run SDPose Estimation"]
-    A["sdpose_model · SDPOSE_MODEL<br/>images · IMAGE<br/>score_threshold · FLOAT<br/>overlay_alpha · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["data_from_florence2 · JSON<br/>grounding_dino_model · GROUNDING_DINO_MODEL<br/>prompt · STRING<br/>gd_threshold · FLOAT<br/>另有 9 项"] -->|可选| N
-    N -->|输出| Z["images · IMAGE<br/>pose_keypoint · POSE_KEYPOINT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Run SDPose Estimation · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

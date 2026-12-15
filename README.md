@@ -1,47 +1,76 @@
-<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="SDPose OOD · 定位图中人物并提取身体与手部关键点"></h1>
+# SDPose OOD
 
-<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a></p>
+简体中文 · [English](README.en.md)
 
-从图像批次中提取人体姿态，输出关键点和可视化结果。可先用 YOLO 或 Grounding DINO 定位目标，再选择是否保留面部、手部和足部细节。
+## 简介
 
-## 使用示例
+从图像批次中提取人体姿态，输出关键点和可视化结果。
 
-![输入人物图像批次 → 选择检测模型定位人物 → 设置关键点筛选阈值 → 导出姿态图和关键点](docs-cn/art/workflow.svg)
+**主要功能**
+
+- 可使用 YOLO 或 Grounding DINO 定位人物
+- 按置信度筛选关键点，分别控制脸部、手部与足部细节
+- 可调节姿态叠加透明度并导出关键点
+
+<details>
+<summary>常用参数的可选值</summary>
+
+- [Load SDPose Model](docs-cn/ports-01.md#node-2) · `unet_precision`  
+  `fp32` · `fp16` · `bf16`
+
+</details>
+
+<a name="catalog"></a>
+
+[查看全部 4 个节点及接线图](docs-cn/nodes.md)
+
+## 示例
+
+<details>
+<summary>提取人体关键点并预览姿态</summary>
+
+相关节点　[Load SDPose Model](docs-cn/ports-01.md#node-2) · [Load YOLO Model](docs-cn/ports-01.md#node-3) · [Run SDPose Estimation](docs-cn/ports-01.md#node-4)
+
+![提取人体关键点并预览姿态](docs-cn/art/workflow.svg)
+
+![Load SDPose Model 接线图](docs-cn/art/node-002.svg)
+
+</details>
+
+<details>
+<summary>检测全身姿态并预览骨架</summary>
+
+![检测全身姿态并预览骨架](example.png)
+
+</details>
+
+## ComfyUI 工作流
+
+在画布上添加 [Load SDPose Model](docs-cn/ports-01.md#node-2)。
+
+先用检测模型定位画面中的人物，再设置关键点筛选阈值。对照姿态预览和原图，决定是否保留面部、手部与足部的细节。
+
+[检测全身姿态并预览骨架 · JSON](workflow/sdpose_ood.json)
 
 <a name="install"></a>
 
-## 安装与定位
+## 安装
 
-接口参考版本 **1.0.5**　·　**4** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
-
-配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+先安装 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) 和 `comfy-cli`，将 CLI 指向提供此版本的 Registry。
 
 ```bash
 comfy node install comfyui-sdpose-ood-offline@1.0.5 --mode local --no-deps --exit-on-fail
 ```
 
-重启 ComfyUI 后，在画布上双击并搜索 **Load GroundingDINO Model (SDPose)**。导入 API 工作流时，用下表中的 `class_type` 核对节点标识。
+`--no-deps` 会跳过依赖安装，运行时使用镜像和包中已有的依赖。重启 ComfyUI 后，双击画布搜索 `Run SDPose Estimation`。
 
-<a name="catalog"></a>
+参考环境为 Linux x86_64、Python 3.12 和 ComfyUI 0.48.1。
 
-## 节点索引
+---
 
-点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
-
-| 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
-|:---|:---|---:|:---|
-| [Load GroundingDINO Model (SDPose)](docs-cn/ports-01.md#node-1) | `GroundingDinoModelLoader_SDPose` | 1 / 0 | `GROUNDING_DINO_MODEL` |
-| [Load SDPose Model](docs-cn/ports-01.md#node-2) | `SDPoseOODLoader` | 4 / 0 | `SDPOSE_MODEL` |
-| [Load YOLO Model](docs-cn/ports-01.md#node-3) | `YOLOModelLoader` | 1 / 0 | `YOLO_MODEL` |
-| [Run SDPose Estimation](docs-cn/ports-01.md#node-4) | `SDPoseOODProcessor` | 5 / 13 | `IMAGE` · `POSE_KEYPOINT` |
-
-## 参考资料
-
-[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
+[打包说明](PACKAGING.md) · [许可协议](LICENSE)
 
 <a name="original"></a>
-
-## 原版说明
 
 <details>
 <summary>展开查看原有文档、来源与版本说明</summary>
